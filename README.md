@@ -1,3 +1,5 @@
+![Adults who could raise emergency funds, by account ownership band](repo_social_preview.png)
+
 # Account Ownership and Financial Resilience: Global Findex 2021
 
 Group project for *Insights through Data* (University of Edinburgh, 2026).
@@ -32,10 +34,11 @@ Financial resilience is the share of adults who could raise emergency funds with
 - Account ownership alone explains 55% of the variation in resilience, but much of that
   reflects development: the link is weak within income groups (r = 0.04 in lower-middle income)
 - With HDI and saving included, adjusted R² is 0.79; HDI and saving matter most
-- The income gap is negatively associated with resilience (p = 0.001) but this does not hold
+- The income gap is negatively associated with resilience (p = 0.001), but this does not hold
   under the looser definition, so it is treated as suggestive
 - The gender gap adds nothing detectable (p = 0.63)
-- Resilience rises sharply only above about 90% account ownership
+- Resilience rises sharply only above about 90% account ownership (54% on average, against
+  17% to 28% in every lower band)
 
 ## Limitations
 One year (2021, during COVID-19); observational country averages, not individuals;
@@ -45,10 +48,13 @@ not causes.
 ## Repository contents
 - `notebook.ipynb`: full analysis (Python, pandas, statsmodels, scikit-learn)
 - `report.pdf`: written report
+- `repo_social_preview.png`: image used above and for the GitHub link preview
 
 ## Run it
+```
 pip install pandas numpy matplotlib seaborn statsmodels scikit-learn
+```
 Place the data files in `data/` and run the notebook top to bottom.
 
 ## Authors
-Group project; see report for contributors.
+Group project; see the report for contributors.
